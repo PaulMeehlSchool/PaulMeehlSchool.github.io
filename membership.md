@@ -3,11 +3,11 @@ layout: page
 title: "Membership"
 ---
 <div style="text-align: justify;">
-Interested PhD students can register for a free membership to the Paul Meehl Graduate School. Members have priority enrollment in the workshops.
+Interested PhD and master students can register for a free membership to the Paul Meehl Graduate School. Members have priority enrollment in the workshops.
 </div>
 **Criteria**
 
-- You must be registered as a PhD student at a European university.
+- You must be registered as a PhD or master student at a European university.
 
 
 
