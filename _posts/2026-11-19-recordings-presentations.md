@@ -7,7 +7,9 @@ share-img: 		./assets/img/vecteezy_public-meetings-and-conferences_.jpg
 ---
 
 
-On 8-9 October 2026, the Paul Meehl Graduate School, in collaboration with the Platform for Young Meta-Scientists (PYMS), hosted the third edition of its Annual Meta Research Symposium at Eindhoven University of Technology. Over two days, early-career researchers and established experts came together to exchange ideas, share research, and explore current challenges and opportunities in metascience.
+On 8–9 October 2026, the Paul Meehl Graduate School, together with the Platform for Young Meta-Scientists (PYMS), hosted the third Annual Meta Research Symposium at Eindhoven University of Technology, with support from Open Science NL (grant ID: 500.010.2606). 
+
+The two-day symposium brought together early-career researchers and established experts from universities across the Netherlands, Germany, Norway, France, Sweden, and Spain, and provided an opportunity to exchanged ideas, presented their research, and discussed current challenges and emerging opportunities in metascience.
 
 <p align="center">
 <img src="../assets/img/MG1234.jpg" alt="Paul Meehl Graduate School Meta Research Symposium 2026" width="60%">
