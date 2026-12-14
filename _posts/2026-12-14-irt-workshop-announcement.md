@@ -8,7 +8,7 @@ share-img: ./assets/img/IRT.jpg
 
 We are excited to announce that registration is now open for the workshop, "Item Response Theory". 
 In this session, Oliver D. Reithmaier will introduce Item Response Theory, how it works, and when it should be used. He will also highlight the differences of this approach with other methods that are commonly used for
-validating and evaluating scales. This workshop will be hands-on, with possibility of participants engaging with IRT in R environment.
+validating and evaluating scales. This workshop will be hands-on, offering participants the opportunity to engage with IRT in the R environment.
 
 For further details about this workshop, click [here](https://paulmeehlschool.github.io/workshops/itr/). Please note that the workshop will be **exclusively in-person** on **January 22, 2026**. We look forward to seeing you in Eindhoven!
 
